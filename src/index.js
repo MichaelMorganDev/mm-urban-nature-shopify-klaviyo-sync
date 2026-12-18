@@ -9,7 +9,7 @@ const SHOPIFY_METAFIELD_TO_KLAVIYO_PROPERTY = {
   "counterpoint:CustomerNumber": "Customer Number",
   "counterpoint:Email": "Email",
   "counterpoint:email": "Email",
-  "counterpoint:FirstSaleDate": "First Sale Date ",
+  "counterpoint:FirstSaleDate": "First Sale Date",
   "counterpoint:LastSaleDate": "Last Sale Date",
   "counterpoint:Name": "Name",
   "counterpoint:PhoneNumber": "Phone Number",
